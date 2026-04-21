@@ -12,6 +12,7 @@ The application provides two translation options in the interface:
 
 - `Encoder–Decoder with Attention (best)`
 - `Local Encoder–Decoder (LSTM + Attention)`
+<img width="953" height="522" alt="image" src="https://github.com/user-attachments/assets/89c13a1d-f452-4f82-84c7-a4bbf1e93b87" />
 
 ## Project Structure
 
