@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Translate | English to Hindi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <main class="container">
+        <header>
+            <div class="logo">
+                <span class="sparkle">✨</span>
+                <h1>Neural<span>Translate</span></h1>
+            </div>
+            <p class="subtitle">Next-generation English to Hindi translation powered by Neural Networks</p>
+        </header>
+
+        <section class="translator-card">
+            <div class="model-selector">
+                <button class="model-btn active" data-model="best">Advanced Model (Best)</button>
+                <button class="model-btn" data-model="local">Local LSTM + Attention</button>
+            </div>
+
+            <div class="translation-grid">
+                <div class="input-pane">
+                    <div class="pane-header">
+                        <span>English</span>
+                        <span class="char-count" id="charCount">0 / 500</span>
+                    </div>
+                    <textarea id="sourceText" placeholder="Enter English text to translate..." maxlength="500"></textarea>
+                    <div class="pane-footer">
+                        <button id="translateBtn" class="primary-btn">
+                            <span class="btn-text">Translate</span>
+                            <span class="loader"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swap-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 16V4m0 0L3 8m4-4l4 4m6-4v12m0 0l4-4m-4 4l-4-4"/>
+                    </svg>
+                </div>
+
+                <div class="output-pane">
+                    <div class="pane-header">
+                        <span>Hindi</span>
+                        <button id="copyBtn" class="icon-btn" title="Copy Translation">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div id="targetText" class="result-area" placeholder="Translation will appear here...">
+                        <p class="placeholder">Translation will appear here...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="info-card" id="metricsCard">
+                <h3>Model Insights</h3>
+                <div class="metrics-grid" id="metricsDisplay">
+                    <p>Metrics will appear once training data is available.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="notification" class="notification">Copied to clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -7,3 +7,5 @@ matplotlib
 kagglehub
 transformers
 sentencepiece
+fastapi
+uvicorn

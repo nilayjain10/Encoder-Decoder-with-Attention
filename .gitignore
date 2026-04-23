@@ -1,0 +1,24 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+venv/
+env/
+
+# Models and Binary large files
+*.pt
+*.pth
+*.bin
+saved_models/
+
+# Dataset (Uncomment if you want to exclude the 40MB csv)
+# Dataset_English_Hindi.csv
+
+# OS files
+.DS_Store
+.directory
+
+# IDE files
+.vscode/
+.idea/
